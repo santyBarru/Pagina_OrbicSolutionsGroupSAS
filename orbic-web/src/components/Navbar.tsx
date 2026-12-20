@@ -20,7 +20,6 @@ export default function Navbar() {
   const navLinks = [
     { label: "Inicio", href: "/" },
     { label: "Servicios", href: "/servicios" },
-    { label: "E-commerce", href: "/nfc" },
     { label: "Planes", href: "/planes" },
     { label: "Proceso", href: "/proceso" },
     { label: "Nosotros", href: "/nosotros" },
