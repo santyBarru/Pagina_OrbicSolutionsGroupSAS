@@ -24,7 +24,10 @@ export default function Footer() {
               necesitan orden, velocidad y control.
             </p>
             <p className="text-gray/60 text-xs mt-4 tracking-wide">
-              Construido sobre OpenAI · Anthropic · n8n
+              Construido sobre Anthropic · n8n
+            </p>
+            <p className="text-gray/60 text-xs mt-2 tracking-wide">
+              Facturador electrónico habilitado ante la DIAN
             </p>
           </div>
 
@@ -74,12 +77,21 @@ export default function Footer() {
             </a>
 
             <a
-              href="https://wa.me/573053308423"
+              href="https://wa.me/573053148064"
               target="_blank"
               rel="noreferrer"
               className="text-gray text-sm hover:text-white transition-colors"
             >
-              WhatsApp
+              WhatsApp · 305 314 8064
+            </a>
+
+            <a
+              href="https://wa.me/573053336210"
+              target="_blank"
+              rel="noreferrer"
+              className="text-gray text-sm hover:text-white transition-colors"
+            >
+              WhatsApp · 305 333 6210
             </a>
 
             <a
@@ -89,6 +101,15 @@ export default function Footer() {
               className="text-gray text-sm hover:text-white transition-colors"
             >
               LinkedIn
+            </a>
+
+            <a
+              href="https://www.instagram.com/orbic.ops/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-gray text-sm hover:text-white transition-colors"
+            >
+              Instagram
             </a>
           </div>
         </div>

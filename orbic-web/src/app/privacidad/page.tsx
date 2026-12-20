@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 const sections = [
   {
     title: "Responsable del tratamiento",
-    content: `Orbic Operations Group S.A.S.\nCorreo: orbic@orbicopsgroup.com\nDomicilio: Bogotá D.C., Colombia`,
+    content: `Orbic Operations Group S.A.S.\nNIT 902.076.559-3\nDomicilio: Carrera 59 A No. 134 - 15, Bogotá D.C., Colombia\nCorreo: orbic@orbicopsgroup.com\nWhatsApp: +57 305 314 8064`,
   },
   {
     title: "1. Datos que recopilamos",
@@ -108,8 +108,8 @@ export default function PrivacidadPage() {
               </span>
             </h1>
             <p className="text-white/40 text-base font-light leading-relaxed max-w-lg mb-3">
-              Orbic Operations Group S.A.S. · Última actualización: junio de
-              2026
+              Orbic Operations Group S.A.S. · NIT 902.076.559-3 · Versión
+              vigente, última actualización: diciembre de 2026
             </p>
             <p className="text-white/25 text-sm font-light">
               En cumplimiento de la Ley 1581 de 2012, el Decreto 1377 de 2013 y
@@ -197,9 +197,9 @@ export default function PrivacidadPage() {
             }}
           >
             <p className="text-white/25 text-xs font-light">
-              Este documento es una plantilla base. Para mayor seguridad
-              jurídica, se recomienda revisión por un abogado antes de su
-              publicación definitiva.
+              Esta es la política vigente de Orbic Operations Group S.A.S. Para
+              ejercer sus derechos como titular, o para cualquier consulta sobre
+              el tratamiento de sus datos, escríbanos a orbic@orbicopsgroup.com.
             </p>
           </motion.div>
         </div>

@@ -77,8 +77,12 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="text-white/35 text-base max-w-sm leading-relaxed mb-12 font-light"
         >
-          Las PyMEs pierden hasta un 30% de sus ventas por procesos manuales.
-          Orbic lo resuelve con automatización que trabaja sola.
+          Las empresas pierden entre 20% y 30% de sus ingresos cada año por
+          ineficiencias operativas. Orbic lo resuelve con automatización que
+          trabaja sola.
+          <span className="block mt-3 text-white/20 text-xs">
+            Fuente: IDC Market Research.
+          </span>
         </motion.p>
 
         <motion.div
@@ -115,7 +119,7 @@ export default function Hero() {
             { n: "−30%", label: "Leads perdidos" },
             { n: "2×", label: "Velocidad de cierre" },
             { n: "24/7", label: "Operación continua" },
-            { n: "< 2 sem", label: "Tiempo de entrega" },
+            { n: "En fecha", label: "Cronograma acordado con el cliente" },
           ].map((s, i) => (
             <motion.div
               key={i}
